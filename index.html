@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мониторинг цен на такси</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+           background: #f5f5f5; color: #1a1a2e; }
+    header { background: #fc3f1d; color: #fff; padding: 40px 20px; text-align: center; }
+    header h1 { font-size: 2rem; margin-bottom: 8px; }
+    header p  { font-size: 1.1rem; opacity: .9; }
+    main { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    .card { background: #fff; border-radius: 12px; padding: 28px;
+            margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+    .card h2 { font-size: 1.2rem; margin-bottom: 12px; color: #fc3f1d; }
+    .card p, .card li { font-size: 1rem; line-height: 1.6; color: #444; }
+    .card ul { padding-left: 20px; }
+    .card ul li { margin-bottom: 6px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 16px; }
+    .feature { background: #fff; border-radius: 10px; padding: 20px;
+                box-shadow: 0 2px 6px rgba(0,0,0,.07); text-align: center; }
+    .feature .icon { font-size: 2.2rem; margin-bottom: 10px; }
+    .feature h3 { font-size: 1rem; margin-bottom: 6px; }
+    .feature p  { font-size: .9rem; color: #666; }
+    footer { text-align: center; padding: 30px; color: #999; font-size: .9rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🚕 Мониторинг цен на такси</h1>
+  <p>Автоматическое отслеживание динамики цен по заданному маршруту</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>О проекте</h2>
+    <p>
+      Веб-сервис для мониторинга цен на такси в реальном времени.
+      Система автоматически опрашивает API Яндекс Такси каждые 60 секунд
+      и строит суточный график изменения стоимости поездки по заданному маршруту.
+    </p>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <div class="icon">📍</div>
+      <h3>Выбор маршрута</h3>
+      <p>Указание точек начала и конца поездки на интерактивной карте</p>
+    </div>
+    <div class="feature">
+      <div class="icon">📈</div>
+      <h3>График цен</h3>
+      <p>Суточный график с почасовой разбивкой и масштабированием по оси Y</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🕐</div>
+      <h3>Авто-опрос</h3>
+      <p>Запрос цены каждые 60 секунд без участия пользователя</p>
+    </div>
+    <div class="feature">
+      <div class="icon">📅</div>
+      <h3>История</h3>
+      <p>Сохранение данных за каждый день для последующего анализа</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Используемые технологии</h2>
+    <ul>
+      <li>Backend: Python, FastAPI, APScheduler, SQLite</li>
+      <li>Frontend: Leaflet.js (карта), Chart.js (графики)</li>
+      <li>API: Яндекс Такси (taxi-routeinfo)</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>© 2026 Мониторинг цен на такси</footer>
+
+</body>
+</html>
